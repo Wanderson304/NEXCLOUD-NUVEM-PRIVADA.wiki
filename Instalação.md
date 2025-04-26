@@ -5,7 +5,7 @@
 
 Observações:
 
-Até a data de 04/2025 o arquivo de configuração para liberar o acesso remoto é: <br>
+Até a data de 04/2025 o arquivo de configuração para liberar o acesso remoto no servidor é: <br>
 [[Obs:]] Recomenda liberar acesso para rede interna <br>
 ```
 vim etc/my.cnf.d/mariadb-server.cnf 
