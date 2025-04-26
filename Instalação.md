@@ -16,6 +16,7 @@ O comando para liberar acesso externo ao banco maria db é: <br>
 
 ```
 GRANT ALL ON nome_do_banco.* to 'nome_usuario'@'%' IDENTIFIED BY 'senha_usuuariol' WITH GRANT OPTION; 
+FLUSH PRIVILEGES;
 ```
 
 **Outros**
