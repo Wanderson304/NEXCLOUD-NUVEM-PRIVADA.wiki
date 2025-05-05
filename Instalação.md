@@ -6,6 +6,7 @@ Observações:
 
 Liberar acesso externo ao banco de dados <br>
 
+[How to enable Remote access to your MariaDB/MySQL database on Ubuntu Bionic or MariaDB < v10.6](https://webdock.io/en/docs/how-guides/database-guides/how-enable-remote-access-your-mariadbmysql-database?srsltid=AfmBOoosrOYRuGTt3kSELVigYKDbpCaWHvsvv2P-BFz5vY6nqNx9NdDe) - [[TOP]]<br>
 [Mariadb remote access mysql server remote access allow multiple IP to access](https://www.youtube.com/watch?app=desktop&v=8EaiHLtVn7Q) <br>
 
 Até a data de 04/2025 o arquivo de configuração para liberar o acesso remoto no servidor é: <br>
@@ -24,4 +25,4 @@ FLUSH PRIVILEGES;
 
 **Outros**
 
-[How to enable Remote access to your MariaDB/MySQL database on Ubuntu Bionic or MariaDB < v10.6](https://webdock.io/en/docs/how-guides/database-guides/how-enable-remote-access-your-mariadbmysql-database?srsltid=AfmBOoosrOYRuGTt3kSELVigYKDbpCaWHvsvv2P-BFz5vY6nqNx9NdDe) - [[TOP]]<br>
+[???]() <br>
