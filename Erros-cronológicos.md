@@ -3,3 +3,8 @@
 [[Error:]] [504 Gateway Timeout]() <br>
 Verificar SE O ip DO BANCO ESTÁ correto no arquivo de configuração do NexCloud arquivo <br> 
 vim /var/www/html/nextcloud/config/config.php As vezes pode ser permissão ou o selinux que está ativado. <br>
+
+**Outros**
+
+Log de erros
+- cd /var/log/httpd/
