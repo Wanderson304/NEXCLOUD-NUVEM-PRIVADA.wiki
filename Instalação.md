@@ -12,7 +12,7 @@ Liberar acesso externo ao banco de dados <br>
 Até a data de 04/2025 o arquivo de configuração para liberar o acesso remoto no servidor é: <br>
 [[Obs:]] Recomenda liberar acesso para rede interna <br>
 ```
-vim etc/my.cnf.d/mariadb-server.cnf 
+vim /etc/my.cnf.d/mariadb-server.cnf 
 ```
 
 O comando para liberar acesso externo ao banco maria db é: <br>
